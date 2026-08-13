@@ -29,7 +29,7 @@ The vulnerability was then successfully exploited using the Metasploit Framework
 •	Recommend remediation
 
 ## 🧪Methodology
- -----------------------------------------------------
+ 
 |      Phase        |         Description              |
 | ----------------- | -------------------------------  |
 | Reconnaissance    | Identified target system         |
@@ -37,7 +37,7 @@ The vulnerability was then successfully exploited using the Metasploit Framework
 | Enumeration       | Detected services and versions   |
 | Exploitation      | Exploited by accessing Meterpreter session          |
 | Post-Exploitation | Confirmed root access            |
- ------------------------------------------------------
+ 
 
 ## 🖥️Lab Setup
 
@@ -45,7 +45,7 @@ The vulnerability was then successfully exploited using the Metasploit Framework
 | ---------------- | -------------- | -------- |
 | Kali Attacker    | 192.168.56.101 | Attacker |
 | Metasploitable 2 | 192.168.56.103 | Target   |
- ----------------------------------------------
+ 
 
 ## 🔎Findings
 
